@@ -42,15 +42,12 @@ nohup submux serve --listen 127.0.0.1:8787 >> ~/.local/state/submux/submux.log 2
 
 ## Everyday use: plain `claude` with `/model`
 
-Point Claude Code at the relay and load the
-[model-router plugin](claude-plugin/model-router/README.md) in
-`~/.claude/settings.json`:
+Point Claude Code at the relay in `~/.claude/settings.json`:
 
 ```json
 {
   "env": {
-    "ANTHROPIC_BASE_URL": "http://127.0.0.1:8787",
-    "CLAUDE_CODE_PLUGIN_DIRS": "/path/to/submux/claude-plugin/model-router"
+    "ANTHROPIC_BASE_URL": "http://127.0.0.1:8787"
   }
 }
 ```
